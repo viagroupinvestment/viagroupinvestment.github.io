@@ -235,3 +235,23 @@ html.js [data-reveal].in{opacity:1;transform:none}
 @media print{html.js [data-reveal]{opacity:1!important;transform:none!important}}
 
 @media (max-width:520px){.foot-item--end{margin-inline-start:0}}
+
+/* ============ NAVY PREVIEW (not deployed) ============
+   Deep navy ground, white type, same line work and type scale.
+   Nothing here touches the live site. */
+:root{
+  --ink:#ffffff;
+  --ink-2:#aebbcb;
+  --paper:#16233a;
+  --paper-2:#1b2a44;
+  --line:#2d3f5c;
+  --line-soft:#26364f;
+  --bronze:#c39a6a;
+  --sand:#d3c0a4;
+}
+header.site{background:rgba(22,35,58,.94)}
+.proof{background:#213656;color:#f4f1ea;border-top:1px solid rgba(255,255,255,.07)}
+.proof .h2{color:#ffffff}
+.stat .k{color:#9fadc0}
+.svc li:hover .num{color:#e0c39a}
+.seal{mix-blend-mode:normal;filter:none}
