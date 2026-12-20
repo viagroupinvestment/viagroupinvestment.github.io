@@ -8,6 +8,16 @@
     ar: 'مجموعة ڤيا الاستثمارية — مقاولات وتشطيبات في القاهرة'
   };
 
+  function syncLinks(lang) {
+    document.querySelectorAll('a[data-cross]').forEach(function (a) {
+      var base = a.getAttribute('data-cross');
+      var i = base.indexOf('#');
+      var path = i < 0 ? base : base.slice(0, i);
+      var hash = i < 0 ? '' : base.slice(i);
+      a.setAttribute('href', path + '?lang=' + lang + hash);
+    });
+  }
+
   function setLang(lang, store) {
     if (lang !== 'ar') lang = 'en';
     root.setAttribute('lang', lang);
@@ -20,6 +30,7 @@
       b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     });
     document.title = TITLES[lang];
+    syncLinks(lang);
     if (store) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
     window.scrollTo(0, 0);
   }
@@ -76,7 +87,10 @@
   }, { passive: true });
   onScroll();
 
+  var asked = null;
+  try { asked = new URLSearchParams(location.search).get('lang'); } catch (e) {}
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  setLang(saved === 'ar' ? 'ar' : 'en', false);
+  var initial = (asked === 'ar' || asked === 'en') ? asked : (saved === 'ar' ? 'ar' : 'en');
+  setLang(initial, false);
 })();
