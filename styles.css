@@ -255,3 +255,19 @@ header.site{background:rgba(22,35,58,.94)}
 .stat .k{color:#9fadc0}
 .svc li:hover .num{color:#e0c39a}
 .seal{mix-blend-mode:normal;filter:none}
+
+/* ============ EXECUTION ENTRY (home-page band) ============
+   The execution page is a secondary entry: a quiet band after the services,
+   not a header item. Same hairline and type system as the rest of the page. */
+.method{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:clamp(50px,7.5vh,92px)}
+.method-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,72px);align-items:start}
+.method-h{margin:16px 0 0;font-size:clamp(24px,2.7vw,37px);font-weight:500;line-height:1.38;letter-spacing:-.01em}
+html[lang="ar"] .method-h{line-height:1.5;letter-spacing:0}
+.method-lede{margin:18px 0 0;max-width:46ch;font-size:15.5px;line-height:1.9;color:var(--ink-2)}
+html[lang="en"] .method-lede{line-height:1.75}
+.method-link{display:inline-flex;align-items:baseline;gap:10px;margin-top:clamp(20px,3vh,32px);font-size:14px;color:var(--bronze);text-decoration:none;border-bottom:1px solid var(--bronze);padding-bottom:4px;transition:color .18s,border-color .18s}
+.method-link:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.method-points{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.method-points li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.8;color:var(--ink-2)}
+.method-points .n{font-size:12px;color:var(--bronze);font-variant-numeric:tabular-nums;padding-top:4px}
+@media (max-width:880px){.method-grid{grid-template-columns:1fr;gap:26px}}
