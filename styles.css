@@ -43,13 +43,17 @@ header.site{
   -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
 }
-.head{display:flex;align-items:center;gap:20px;min-height:94px}
-.brand{display:flex;align-items:center;gap:15px;text-decoration:none;padding-block:16px}
-.brand img{height:32px;width:auto}
-.brand-name{display:block;font-size:16px;font-weight:600;line-height:1.25}
-.brand-sub{display:block;font-size:9.5px;text-transform:uppercase;color:var(--ink-2);margin-top:5px;line-height:1}
-[data-page="ar"] .brand-sub{letter-spacing:.2em}
-[data-page="en"] .brand-sub{letter-spacing:.02em;font-size:11px}
+.head{display:flex;align-items:center;gap:20px;min-height:112px}
+/* Lockup A — stacked wordmark. Mark, word and descriptor share one centre line;
+   every size is an em of .brand, so the whole block scales from one number. */
+.brand{display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:30px;line-height:1;text-decoration:none;padding-block:14px;transition:font-size .35s ease}
+.brand img{height:.90em;width:auto;transition:height .35s ease}
+.brand-word{display:block;font-size:1em;font-weight:500;letter-spacing:.005em;line-height:1;margin-top:.30em}
+.brand-word--ar{font-size:.66em;letter-spacing:0;line-height:1.45;margin-top:.18em}
+.brand-desc{display:block;font-size:.225em;font-weight:500;text-transform:uppercase;color:var(--ink-2);
+  letter-spacing:.34em;text-indent:.34em;line-height:1;margin-top:.36em;transition:opacity .25s ease}
+.brand--foot{font-size:24px;padding-block:0}
 nav{margin-inline:auto;display:flex;gap:34px}
 nav a{font-size:13.5px;color:var(--ink-2);text-decoration:none;padding-block:6px;border-bottom:1px solid transparent;transition:color .18s,border-color .18s}
 nav a:hover{color:var(--ink);border-bottom-color:var(--bronze)}
@@ -176,7 +180,8 @@ html[lang="ar"] .stat .k{line-height:1.7}
 
 /* ---------------- footer ---------------- */
 footer{border-top:1px solid var(--line)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:24px;font-size:12.5px;color:var(--ink-2)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:24px;font-size:12.5px;color:var(--ink-2)}
+.foot-meta{display:flex;flex-direction:column;gap:6px;align-items:flex-end;text-align:end}
 
 /* ---------------- responsive ---------------- */
 @media (max-width:1040px){
@@ -191,8 +196,8 @@ footer{border-top:1px solid var(--line)}
 }
 @media (max-width:880px){
   nav{display:none}
-  .head{min-height:76px}
-  .brand img{height:27px}
+  .head{min-height:84px}
+  .brand{font-size:24px;padding-block:9px}
   .langswitch{margin-inline-start:auto}
   .stats{grid-template-columns:1fr 1fr;row-gap:34px}
   .stat{padding-inline:0;border-inline-start:0}
@@ -213,9 +218,11 @@ footer{border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 
 /* ---------------- motion (added after the Sarh study) ---------------- */
-.head{transition:min-height .35s ease}
-.brand img{transition:height .35s ease}
-@media (min-width:881px){body.scrolled .head{min-height:72px}body.scrolled .brand img{height:26px}}
+@media (min-width:881px){
+  body.scrolled .head{min-height:84px}
+  body.scrolled .brand{font-size:25px;padding-block:10px}
+  body.scrolled .brand-desc{opacity:0;margin-top:0}
+}
 
 html.js [data-reveal]{opacity:0;transform:translateY(16px);
   transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
@@ -271,3 +278,8 @@ html[lang="en"] .method-lede{line-height:1.75}
 .method-points li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.8;color:var(--ink-2)}
 .method-points .n{font-size:12px;color:var(--bronze);font-variant-numeric:tabular-nums;padding-top:4px}
 @media (max-width:880px){.method-grid{grid-template-columns:1fr;gap:26px}}
+
+@media (max-width:520px){
+  .foot{flex-direction:column;align-items:flex-start;gap:18px}
+  .foot-meta{align-items:flex-start;text-align:start}
+}
