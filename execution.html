@@ -1,462 +1,205 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>طريقة التنفيذ — مجموعة ڤيا الاستثمارية</title>
-<meta name="description" content="طريقة التنفيذ عند Via Group Investment: إدارة التنفيذ بأجر شهري، وتشطيب كامل متقسم مراحل، وكل مرحلة بتتمول قبل ما تبدأ.">
-<meta property="og:title" content="طريقة التنفيذ — Via Group Investment">
-<meta property="og:description" content="إدارة تنفيذ وتشطيب بالمراحل في القاهرة.">
+<title>How we work · Via Group Investment</title>
+<meta name="description" content="Execution management on a monthly fee, and a complete fit-out split into funded stages, in Cairo.">
+<meta property="og:title" content="How we work · Via Group Investment">
+<meta property="og:description" content="Execution management on a monthly fee, and a complete fit-out split into funded stages, in Cairo.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/mark-paper.png">
 <link rel="stylesheet" href="styles.css">
-<style>
-/* ---- execution page only ---- */
-.exec-hero{padding-block:clamp(52px,7.5vh,94px) clamp(30px,4.5vh,52px)}
-.exec-hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
-.exec-hero h1{max-width:none;font-size:clamp(36px,5.2vw,80px);line-height:1.08}
-html[lang="ar"] .exec-hero h1{font-size:clamp(34px,4.9vw,74px);line-height:1.3}
-.exec-hero .lede{max-width:46ch;padding-bottom:8px}
-@media (max-width:880px){.exec-hero-grid{grid-template-columns:1fr;gap:20px}.exec-hero .lede{padding-bottom:0}}
-
-.products{margin-top:clamp(6px,1.6vh,16px)}
-.product{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:clamp(18px,4vw,64px);padding-block:clamp(28px,4.6vh,52px);border-top:1px solid var(--line)}
-.products .product:last-child{border-bottom:1px solid var(--line)}
-.product .num{display:block;font-size:clamp(38px,4.2vw,60px);font-weight:300;line-height:.9;letter-spacing:-.02em;color:var(--bronze);font-variant-numeric:tabular-nums;margin-bottom:16px}
-.product h2{margin:0;font-size:clamp(23px,2.4vw,34px);font-weight:600;line-height:1.3;max-width:16ch}
-html[lang="en"] .product h2{letter-spacing:-.015em}
-.product .who{margin:0;font-size:15px;line-height:1.9;color:var(--ink-2);max-width:64ch}
-.stages-k{margin:clamp(18px,2.4vh,24px) 0 0;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
-html[lang="ar"] .stages-k{letter-spacing:0;font-size:12px}
-.stages{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(16px,2.6vw,34px)}
-.stages li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;line-height:1.6}
-.stages .n{font-size:11.5px;color:var(--bronze);font-variant-numeric:tabular-nums}
-.checks{list-style:none;margin:clamp(18px,2.6vh,26px) 0 0;padding:0;display:grid;gap:10px}
-.checks li{position:relative;padding-inline-start:24px;font-size:15.5px;line-height:1.85}
-.checks li::before{content:"";position:absolute;inset-inline-start:0;top:.8em;width:11px;height:1px;background:var(--bronze)}
-.paydl{display:grid;gap:14px;margin:clamp(18px,2.6vh,26px) 0 0;padding-top:clamp(16px,2.4vh,22px);border-top:1px solid var(--line)}
-.paydl div{display:grid;grid-template-columns:clamp(88px,10vw,128px) 1fr;gap:clamp(10px,2vw,22px);align-items:baseline}
-.paydl dt{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
-html[lang="ar"] .paydl dt{letter-spacing:0;font-size:12px}
-.paydl dd{margin:0;font-size:15.5px;line-height:1.85;color:var(--ink-2)}
-.paydl dd strong{color:var(--ink);font-weight:600}
-@media (max-width:880px){
-  .product{grid-template-columns:1fr;gap:16px;padding-block:clamp(26px,4vh,38px)}
-  .product h2{max-width:24ch}
-  .paydl div{grid-template-columns:1fr;gap:4px}
-}
-@media (max-width:560px){.stages{grid-template-columns:1fr}}
-
-.statement{background:#213656;border-top:1px solid rgba(255,255,255,.07);padding-block:clamp(52px,8vh,92px)}
-.statement .label{color:var(--sand)}
-.statement .stmt{margin:18px 0 0;font-size:clamp(30px,4.4vw,58px);font-weight:400;line-height:1.15;letter-spacing:-.02em;color:#fff;max-width:16ch}
-html[lang="ar"] .statement .stmt{line-height:1.32;letter-spacing:0;max-width:18ch}
-.statement p.body{margin:clamp(18px,2.6vh,26px) 0 0;max-width:62ch;font-size:clamp(15px,1.2vw,17px);line-height:1.95;color:#b9c5d5}
-
-.svc-strip{list-style:none;margin:clamp(22px,3.4vh,34px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.4vw,34px)}
-.svc-strip li{padding-top:16px;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
-.svc-strip li span{display:block;font-size:11.5px;color:var(--bronze);margin-bottom:9px;font-variant-numeric:tabular-nums}
-@media (max-width:880px){.svc-strip{grid-template-columns:1fr 1fr;row-gap:22px}}
-@media (max-width:520px){.svc-strip{grid-template-columns:1fr}}
-
-.worklist{list-style:none;margin:clamp(20px,3vh,30px) 0 0;padding:0;border-top:1px solid var(--line)}
-.worklist li{display:grid;grid-template-columns:1fr auto;gap:6px clamp(16px,3vw,40px);align-items:baseline;padding:clamp(16px,2.2vh,22px) 0;border-bottom:1px solid var(--line-soft)}
-.worklist .t{font-size:clamp(16px,1.6vw,19px);font-weight:500}
-.worklist .m{font-size:13.5px;color:var(--ink-2);text-align:end;font-variant-numeric:tabular-nums}
-.worklist .m b{color:var(--bronze);font-weight:500}
-@media (max-width:880px){.worklist li{grid-template-columns:1fr;gap:2px}.worklist .m{text-align:start}}
-</style>
 <script>document.documentElement.className+=" js";</script>
 </head>
-<body>
-<!-- ============ ARABIC (default on this page) ============ -->
-<div data-page="ar" lang="ar" dir="rtl">
+<body data-page="execution" class="">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site">
-    <div class="wrap head">
-      <a class="brand" href="index.html?lang=ar" data-cross="index.html" aria-label="مجموعة ڤيا الاستثمارية — Via Group Investment">
-        <img src="assets/mark-paper.png" alt="" width="38" height="30">
-        <span class="brand-word brand-word--ar">مجموعة ڤيا الاستثمارية</span>
-        <span class="brand-desc">Via Group Investment</span>
-      </a>
-      <nav aria-label="أقسام الموقع">
-        <a href="index.html?lang=ar#services" data-cross="index.html#services">الخدمات</a>
-        <a href="index.html?lang=ar#work" data-cross="index.html#work">أعمالنا</a>
-        <a href="index.html?lang=ar#contact" data-cross="index.html#contact">تواصل</a>
-      </nav>
-      <div class="langswitch" role="group" aria-label="اللغة">
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" data-lang="ar" aria-pressed="true">العربية</button>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html" aria-label="Via Group Investment · مجموعة ڤيا الاستثمارية"><img src="assets/mark-paper.png" alt="" width="34" height="34"><span class="brand-txt"><span class="brand-word en">VIA</span><span class="brand-word ar">ڤيا</span><span class="brand-desc en">Group Investment</span><span class="brand-desc ar">مجموعة ڤيا الاستثمارية</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html"><span class="en">About</span><span class="ar">من نحن</span></a><a href="services.html"><span class="en">Our Services</span><span class="ar">خدماتنا</span></a><a href="projects.html"><span class="en">Projects</span><span class="ar">المشروعات</span></a><a href="sectors.html"><span class="en">Sectors</span><span class="ar">القطاعات</span></a><a href="insights.html"><span class="en">Insights</span><span class="ar">رؤى</span></a><a href="contact.html"><span class="en">Contact</span><span class="ar">تواصل</span></a></nav>
+    <div class="hdr-tools">
+      <div class="lang " role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ar" aria-pressed="false">عربي</button></div>
+      <a class="btn btn--line" href="contact.html"><span class="en">Get in Touch</span><span class="ar">تواصل معنا</span><span class="arw" aria-hidden="true">→</span></a>
+      <button class="mnav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <div class="mnav-top"><a class="brand" href="index.html" aria-label="Via Group Investment · مجموعة ڤيا الاستثمارية"><img src="assets/mark-paper.png" alt="" width="34" height="34"><span class="brand-txt"><span class="brand-word en">VIA</span><span class="brand-word ar">ڤيا</span><span class="brand-desc en">Group Investment</span><span class="brand-desc ar">مجموعة ڤيا الاستثمارية</span></span></a><button class="mnav-close" type="button" aria-label="Close menu">×</button></div>
+  <nav aria-label="Mobile"><a href="index.html"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html"><span class="en">About</span><span class="ar">من نحن</span></a><a href="services.html"><span class="en">Our Services</span><span class="ar">خدماتنا</span></a><a href="projects.html"><span class="en">Projects</span><span class="ar">المشروعات</span></a><a href="sectors.html"><span class="en">Sectors</span><span class="ar">القطاعات</span></a><a href="insights.html"><span class="en">Insights</span><span class="ar">رؤى</span></a><a href="contact.html"><span class="en">Contact</span><span class="ar">تواصل</span></a></nav>
+  <div class="mnav-foot">
+    <a href="mailto:info@viagroupinvestment.com">info@viagroupinvestment.com</a>
+    <a href="https://wa.me/201000884884"><span class="en">WhatsApp</span><span class="ar">واتساب</span></a>
+    <span><span class="en">Cairo, Egypt</span><span class="ar">القاهرة، مصر</span></span>
+    <div class="lang " role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ar" aria-pressed="false">عربي</button></div>
+  </div>
+</div>
+<main id="main">
+
+<section class="exec-hero">
+  <div class="wrap exec-hero-in">
+    <div>
+      <p class="label" data-reveal><span class="en">How we work · Cairo</span><span class="ar">طريقة التنفيذ · القاهرة</span></p>
+      <h1 class="en">Fit-out in stages, and execution management.</h1>
+      <h1 class="ar">تشطيب بالمراحل، وإدارة تنفيذ.</h1>
+      <p class="lede"><span class="en">Two products for the unit owner: execution management for an owner who already has tradesmen, and a complete fit-out split into stages, each funded before it starts.</span><span class="ar">منتجان لصاحب الوحدة: إدارة التنفيذ لصاحب وحدة عنده صنايعية، وتشطيب كامل مقسّم على مراحل، وكل مرحلة تُموّل قبل أن تبدأ.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head" data-reveal style="padding-top:clamp(40px,6vh,64px)">
+      <div>
+        <p class="label"><span class="en">The two products</span><span class="ar">المنتجان</span></p>
+        <h2 class="h2"><span class="en">What you actually get</span><span class="ar">إيه اللي بتاخده بالظبط</span></h2>
+      </div>
+      <p><span class="en">No prices on this page. The price follows the site visit and the bill of quantities, in writing, before any commitment.</span><span class="ar">مفيش أسعار في الصفحة. السعر بعد المعاينة والمقايسة، ومكتوب قبل أي التزام.</span></p>
+    </div>
+
+    <div class="product" data-reveal>
+      <div>
+        <span class="num">01</span>
+        <h2><span class="en">Execution management</span><span class="ar">إدارة التنفيذ لصاحب الوحدة</span></h2>
+        <p class="who"><span class="en">For an owner of an apartment, villa or administrative building who already has tradesmen or contractors, and needs someone to run them and check their work.</span><span class="ar">لمين: صاحب شقة أو فيلا أو مبنى إداري عنده صنايعية أو مقاولين، ومحتاج حد يمسكهم ويراجع شغلهم بدله.</span></p>
+      </div>
+      <div>
+        <ul class="checks">
+          <li><span class="en">Review of the bill of quantities and the drawings before any work starts.</span><span class="ar">مراجعة المقايسة والرسومات قبل ما يبدأ أي شغل.</span></li>
+          <li><span class="en">Choosing the trades and negotiating the prices, while you agree and you pay.</span><span class="ar">اختيار الصنايعية والمساومة على الأسعار، وأنت اللي بتتفق وبتدفع.</span></li>
+          <li><span class="en">A stage schedule, and daily supervision on site.</span><span class="ar">جدول زمني للمراحل، ومتابعة يومية للموقع.</span></li>
+          <li><span class="en">Sign-off of every item before you pay for it, with a weekly photo report.</span><span class="ar">استلام كل بند قبل ما تدفعله، وتقرير أسبوعي بالصور.</span></li>
+        </ul>
+        <dl class="paydl">
+          <div><dt><span class="en">How it is paid</span><span class="ar">طريقة الدفع</span></dt><dd><span class="en">A monthly fee, paid in advance at the start of each month. No percentage on materials, and the money moves between you and the tradesman directly.</span><span class="ar">أجر شهري، مدفوع مقدم في أول كل شهر. مفيش نسبة على الخامات، والفلوس بتتعامل بينك وبين الصنايعي مباشرة.</span></dd></div>
+          <div><dt><span class="en">What we need</span><span class="ar">محتاج منك</span></dt><dd><span class="en">The drawings if they exist, an approximate budget, and decisions made on time.</span><span class="ar">الرسومات إن وجدت، وميزانية تقريبية، وقرار في وقته.</span></dd></div>
+        </dl>
       </div>
     </div>
-  </header>
 
-  <main id="top">
-
-    <section class="exec-hero">
-      <div class="wrap exec-hero-grid">
-        <div>
-          <p class="eyebrow" data-reveal>طريقة التنفيذ · القاهرة</p>
-          <h1 data-reveal>تشطيب بالمراحل، وإدارة تنفيذ.</h1>
-        </div>
-        <p class="lede" data-reveal>منتجان لصاحب الوحدة: إدارة التنفيذ لصاحب وحدة عنده صنايعية، وتشطيب كامل متقسم مراحل، وكل مرحلة بتتمول قبل ما تبدأ.</p>
+    <div class="product" data-reveal>
+      <div>
+        <span class="num">02</span>
+        <h2><span class="en">Fit-out in stages</span><span class="ar">تشطيب بالمراحل</span></h2>
+        <p class="who"><span class="en">For an owner who wants the whole fit-out from one place, without putting large money down at the start.</span><span class="ar">لمين: صاحب وحدة عايز التشطيب كله من مكان واحد، من غير ما يحط فلوس كبيرة في الأول.</span></p>
       </div>
-    </section>
-
-    <section class="section" data-section="method" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">المنتجان</p>
-          <h2 class="h2">إيه اللي بتاخده بالظبط</h2>
-          <p class="sec-note">مفيش أسعار في الصفحة. السعر بعد المعاينة والمقايسة، ومكتوب قبل أي التزام.</p>
-        </div>
-
-        <div class="products">
-
-          <article class="product" data-reveal>
-            <div class="product-head">
-              <span class="num">٠١</span>
-              <h2>إدارة التنفيذ لصاحب الوحدة</h2>
-            </div>
-            <div>
-              <p class="who">لمين: صاحب شقة أو فيلا أو مبنى إداري عنده صنايعية أو مقاولين، ومحتاج حد يمسكهم ويراجع شغلهم بدله.</p>
-              <ul class="checks">
-                <li>مراجعة المقايسة والرسومات قبل ما يبدأ أي شغل.</li>
-                <li>اختيار الصنايعية والمساومة على الأسعار، وأنت اللي بتتفق وبتدفع.</li>
-                <li>جدول زمني للمراحل، ومتابعة يومية للموقع.</li>
-                <li>استلام كل بند قبل ما تدفعله، وتقرير أسبوعي بالصور.</li>
-              </ul>
-              <dl class="paydl">
-                <div><dt>طريقة الدفع</dt><dd>أجر شهري، مدفوع مقدم في أول كل شهر. مفيش نسبة على الخامات، والفلوس بتتعامل بينك وبين الصنايعي مباشرة.</dd></div>
-                <div><dt>محتاج منك</dt><dd>الرسومات إن وجدت، وميزانية تقريبية، وقرار في وقته.</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="product" data-reveal>
-            <div class="product-head">
-              <span class="num">٠٢</span>
-              <h2>تشطيب بالمراحل</h2>
-            </div>
-            <div>
-              <p class="who">لمين: صاحب وحدة عايز التشطيب كله من مكان واحد، من غير ما يحط فلوس كبيرة في الأول.</p>
-              <p class="stages-k">الشغل متقسم مراحل</p>
-              <ol class="stages">
-                <li><span class="n">٠١</span><span>تأسيس كهرباء وسباكة</span></li>
-                <li><span class="n">٠٢</span><span>محارة</span></li>
-                <li><span class="n">٠٣</span><span>جبس</span></li>
-                <li><span class="n">٠٤</span><span>سيراميك</span></li>
-                <li><span class="n">٠٥</span><span>نجارة وأبواب</span></li>
-                <li><span class="n">٠٦</span><span>دهانات</span></li>
-                <li><span class="n">٠٧</span><span>تسليم</span></li>
-              </ol>
-              <ul class="checks">
-                <li>كل مرحلة بتتمول قبل بدايتها. مفيش مرحلة بتبدأ قبل ما تمويلها يكون موجود.</li>
-                <li>مفيش مقدم كبير في الأول، والدفعة الأخيرة بعد استلام البنود.</li>
-                <li>كل مرحلة ليها مقايسة مكتوبة ومستندات، وبتستلمها بند بند.</li>
-              </ul>
-              <dl class="paydl">
-                <div><dt>النتيجة</dt><dd><strong>مش محتاج تحط رأس مال في إيد حد</strong>، وكل جنيه ليه بند وورقة.</dd></div>
-              </dl>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="statement">
-      <div class="wrap">
-        <p class="label" data-reveal>ليه الدفع بالشكل ده</p>
-        <h2 class="stmt" data-reveal>فلوسك بتفضل معاك.</h2>
-        <p class="body" data-reveal>كل مرحلة بتتسلّم وتتستلم الأول، وبعدها بتتموّل المرحلة اللي بعدها. مفيش مقدم كبير في الأول، وكل جنيه وراه بند متوثق ومستلم.</p>
-      </div>
-    </section>
-
-    <section class="section" data-section="services">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">الخدمات</p>
-          <h2 class="h2">الخدمات الأربعة</h2>
-        </div>
-        <ol class="svc-strip" data-reveal>
-          <li><span>٠١</span>المقاولات العامة</li>
-          <li><span>٠٢</span>التشطيبات</li>
-          <li><span>٠٣</span>إدارة التنفيذ والإشراف</li>
-          <li><span>٠٤</span>توريد العمالة والمواد</li>
+      <div>
+        <p class="stages-k"><span class="en">The work is split into stages</span><span class="ar">الشغل متقسم مراحل</span></p>
+        <ol class="stages">
+          <li><span class="n">01</span><span><span class="en">Electrical and plumbing first fix</span><span class="ar">تأسيس كهرباء وسباكة</span></span></li>
+          <li><span class="n">02</span><span><span class="en">Plastering</span><span class="ar">محارة</span></span></li>
+          <li><span class="n">03</span><span><span class="en">Gypsum</span><span class="ar">جبس</span></span></li>
+          <li><span class="n">04</span><span><span class="en">Tiling</span><span class="ar">سيراميك</span></span></li>
+          <li><span class="n">05</span><span><span class="en">Joinery and doors</span><span class="ar">نجارة وأبواب</span></span></li>
+          <li><span class="n">06</span><span><span class="en">Paint</span><span class="ar">دهانات</span></span></li>
+          <li><span class="n">07</span><span><span class="en">Handover</span><span class="ar">تسليم</span></span></li>
         </ol>
+        <ul class="checks">
+          <li><span class="en">Each stage is funded before it starts. No stage begins before its funding is in place.</span><span class="ar">كل مرحلة بتتمول قبل بدايتها. مفيش مرحلة بتبدأ قبل ما تمويلها يكون موجود.</span></li>
+          <li><span class="en">No large deposit up front, and the final payment follows item-by-item handover.</span><span class="ar">مفيش مقدم كبير في الأول، والدفعة الأخيرة بعد استلام البنود.</span></li>
+          <li><span class="en">Every stage has a written bill of quantities and paperwork, handed over item by item.</span><span class="ar">كل مرحلة ليها مقايسة مكتوبة ومستندات، وبتستلمها بند بند.</span></li>
+        </ul>
+        <dl class="paydl">
+          <div><dt><span class="en">The result</span><span class="ar">النتيجة</span></dt><dd><span class="en">You are not putting capital in anyone's hands, and every pound has an item and a paper behind it.</span><span class="ar">مش محتاج تحط رأس مال في إيد حد، وكل جنيه ليه بند وورقة.</span></dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="section" data-section="work" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">من البروفايل</p>
-          <h2 class="h2">سابقة الأعمال في القاهرة</h2>
-        </div>
-        <ul class="worklist" data-reveal>
-          <li><span class="t">٣ عماير في التجمع الخامس</span><span class="m">٤٥٠ م² <b>·</b> تنفيذ كامل</span></li>
-          <li><span class="t">تشطيب مبنى إداري في الشيخ زايد</span><span class="m">١٬٢٠٠ م² <b>·</b> تشطيب كامل</span></li>
-          <li><span class="t">عمارتان في التجمع الخامس لصاحبهما</span><span class="m">إشراف وتنفيذ</span></li>
-          <li><span class="t">مبنى ١١ دور في جسر السويس</span><span class="m">٥٠٠ م² <b>·</b> تنفيذ كامل</span></li>
+<section class="exec-statement">
+  <div class="wrap">
+    <p class="label" data-reveal><span class="en">Why it is paid this way</span><span class="ar">ليه الدفع بالشكل ده</span></p>
+    <h2 class="stmt" data-reveal><span class="en">Your money stays with you.</span><span class="ar">فلوسك بتفضل معاك.</span></h2>
+    <p class="body" data-reveal><span class="en">Each stage is delivered and accepted first, and the next stage is funded after that. There is no large deposit up front, and every pound sits against an item that is documented and signed off.</span><span class="ar">كل مرحلة بتتسلّم وتتستلم الأول، وبعدها بتتموّل المرحلة اللي بعدها. مفيش مقدم كبير في الأول، وكل جنيه وراه بند متوثق ومستلم.</span></p>
+  </div>
+</section>
+
+<section class="sec sec--deep">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label" data-reveal><span class="en">Services</span><span class="ar">الخدمات</span></p>
+        <h2 class="h2" data-reveal><span class="en">The four services</span><span class="ar">الخدمات الأربعة</span></h2>
+      </div>
+      <p data-reveal><a class="sec-link" href="services.html" style="margin-top:0"><span class="en">All services in detail</span><span class="ar">كل الخدمات بالتفصيل</span><span class="arw" aria-hidden="true">→</span></a></p>
+    </div>
+    <ol class="svc-strip" data-reveal>
+      <li><span>01</span><span class="en">General contracting</span><span class="ar">المقاولات العامة</span></li>
+      <li><span>02</span><span class="en">Fit-out and finishing</span><span class="ar">التشطيبات</span></li>
+      <li><span>03</span><span class="en">Execution management and supervision</span><span class="ar">إدارة التنفيذ والإشراف</span></li>
+      <li><span>04</span><span class="en">Labour and materials supply</span><span class="ar">توريد العمالة والمواد</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--rule sec--tight">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label" data-reveal><span class="en">From the profile</span><span class="ar">من البروفايل</span></p>
+        <h2 class="h2" data-reveal><span class="en">Cairo work</span><span class="ar">سابقة الأعمال في القاهرة</span></h2>
+      </div>
+      <p data-reveal><a class="sec-link" href="projects.html" style="margin-top:0"><span class="en">All projects</span><span class="ar">كل المشروعات</span><span class="arw" aria-hidden="true">→</span></a></p>
+    </div>
+    <ul class="worklist" data-reveal>
+      <li><span class="t"><span class="en">Three buildings in the Fifth Settlement</span><span class="ar">٣ عماير في التجمع الخامس</span></span><span class="m"><span class="en">450 m² · full execution</span><span class="ar">٤٥٠ م² · تنفيذ كامل</span></span></li>
+      <li><span class="t"><span class="en">Fit-out of an administrative building in Sheikh Zayed</span><span class="ar">تشطيب مبنى إداري في الشيخ زايد</span></span><span class="m"><span class="en">1,200 m² · complete fit-out</span><span class="ar">١٬٢٠٠ م² · تشطيب كامل</span></span></li>
+      <li><span class="t"><span class="en">Two client buildings in the Fifth Settlement</span><span class="ar">عمارتان في التجمع الخامس لصاحبهما</span></span><span class="m"><span class="en">supervision and execution</span><span class="ar">إشراف وتنفيذ</span></span></li>
+      <li><span class="t"><span class="en">An 11-floor building in Gesr El Suez</span><span class="ar">مبنى ١١ دور في جسر السويس</span></span><span class="m"><span class="en">500 m² · full execution</span><span class="ar">٥٠٠ م² · تنفيذ كامل</span></span></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2 data-reveal><span class="en">Tell us about your project.</span><span class="ar">احكِ لنا عن مشروعك.</span></h2>
+      <p data-reveal><span class="en">Send the location, the size and the drawings if you have them. We come back with a scope and a price in writing.</span><span class="ar">أرسل الموقع والمساحة والرسومات إن وُجدت، ونعود إليك بنطاق عمل وسعر مكتوب.</span></p>
+    </div>
+    <div class="cta-acts">
+      <a class="btn btn--solid" href="mailto:info@viagroupinvestment.com">info@viagroupinvestment.com</a>
+      <a class="btn btn--ghost" href="https://wa.me/201000884884"><span class="en">WhatsApp</span><span class="ar">واتساب</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="Via Group Investment · مجموعة ڤيا الاستثمارية"><img src="assets/mark-paper.png" alt="" width="34" height="34"><span class="brand-txt"><span class="brand-word en">VIA</span><span class="brand-word ar">ڤيا</span><span class="brand-desc en">Group Investment</span><span class="brand-desc ar">مجموعة ڤيا الاستثمارية</span></span></a>
+        <p class="ft-tag"><span class="en">Contracting, fit-out and real estate development in Cairo. Our own projects, and our clients'.</span><span class="ar">مقاولات وتشطيبات وتطوير عقاري في القاهرة. مشروعاتنا ومشروعات عملائنا.</span></p>
+      </div>
+      <div>
+        <h4><span class="en">Company</span><span class="ar">الشركة</span></h4>
+        <ul><li><a href="about.html"><span class="en">About</span><span class="ar">من نحن</span></a></li><li><a href="services.html"><span class="en">Our Services</span><span class="ar">خدماتنا</span></a></li><li><a href="projects.html"><span class="en">Projects</span><span class="ar">المشروعات</span></a></li><li><a href="sectors.html"><span class="en">Sectors</span><span class="ar">القطاعات</span></a></li><li><a href="insights.html"><span class="en">Insights</span><span class="ar">رؤى</span></a></li><li><a href="contact.html"><span class="en">Contact</span><span class="ar">تواصل</span></a></li></ul>
+      </div>
+      <div>
+        <h4><span class="en">Services</span><span class="ar">الخدمات</span></h4>
+        <ul><li><a href="services.html#contracting"><span class="en">General contracting</span><span class="ar">المقاولات العامة</span></a></li><li><a href="services.html#fitout"><span class="en">Fit-out and finishing</span><span class="ar">التشطيبات</span></a></li><li><a href="services.html#management"><span class="en">Execution management</span><span class="ar">إدارة التنفيذ</span></a></li><li><a href="services.html#supply"><span class="en">Labour and materials</span><span class="ar">توريد العمالة والمواد</span></a></li></ul>
+      </div>
+      <div>
+        <h4><span class="en">Contact</span><span class="ar">تواصل</span></h4>
+        <ul>
+          <li><a href="mailto:info@viagroupinvestment.com">info@viagroupinvestment.com</a></li>
+          <li><a href="https://wa.me/201000884884"><span class="en">WhatsApp</span><span class="ar">واتساب</span></a></li>
+          <li><a href="execution.html"><span class="en">How we work</span><span class="ar">طريقة التنفيذ</span></a></li>
+          <li><span class="en">Cairo, Egypt</span><span class="ar">القاهرة، مصر</span></li>
         </ul>
       </div>
-    </section>
-
-    <section class="contact" data-section="contact">
-      <div class="wrap contact-grid">
-        <div class="contact-copy" data-reveal>
-          <p class="label">تواصل</p>
-          <h2 class="h2">ابدأ بمعاينة</h2>
-          <p class="contact-line"><a class="email" href="mailto:info@viagroupinvestment.com">info@viagroupinvestment.com</a></p>
-          <p class="contact-meta"><a href="https://wa.me/201000884884">واتساب</a> <span class="dot">·</span> <span>القاهرة، مصر</span></p>
-        </div>
-        <img class="seal" data-reveal src="assets/seal-light.png" alt="ختم الشركة" width="220" height="220">
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="wrap foot">
-      <span class="brand brand--foot">
-        <img src="assets/mark-paper.png" alt="" width="38" height="30">
-        <span class="brand-word brand-word--ar">مجموعة ڤيا الاستثمارية</span>
-        <span class="brand-desc">Via Group Investment</span>
-      </span>
-      <div class="foot-meta">
-        <span>© ٢٠٢٦ مجموعة ڤيا الاستثمارية</span>
-        <span><a href="index.html?lang=ar" data-cross="index.html" style="text-decoration:none;border-bottom:1px solid var(--line)">الصفحة الرئيسية</a> · Via Group Investment</span>
-      </div>
     </div>
-  </footer>
-
-</div>
-<!-- ============ ENGLISH ============ -->
-<div data-page="en" lang="en" dir="ltr" hidden>
-
-  <header class="site">
-    <div class="wrap head">
-      <a class="brand" href="index.html?lang=en" data-cross="index.html" aria-label="Via Group Investment — مجموعة ڤيا الاستثمارية">
-        <img src="assets/mark-paper.png" alt="" width="38" height="30">
-        <span class="brand-word">VIA</span>
-        <span class="brand-desc">Group Investment</span>
-      </a>
-      <nav aria-label="Site sections">
-        <a href="index.html?lang=en#services" data-cross="index.html#services">Services</a>
-        <a href="index.html?lang=en#work" data-cross="index.html#work">Work</a>
-        <a href="index.html?lang=en#contact" data-cross="index.html#contact">Contact</a>
-      </nav>
-      <div class="langswitch" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
-      </div>
+    <div class="ft-bot">
+      <span>© 2026 Via Group Investment · <span class="en">All rights reserved</span><span class="ar">جميع الحقوق محفوظة</span></span>
+      <div class="lang " role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ar" aria-pressed="false">عربي</button></div>
     </div>
-  </header>
-
-  <main id="top">
-
-    <section class="exec-hero">
-      <div class="wrap exec-hero-grid">
-        <div>
-          <p class="eyebrow" data-reveal>How we work · Cairo</p>
-          <h1 data-reveal>Fit-out in stages, and execution management.</h1>
-        </div>
-        <p class="lede" data-reveal>Two products for the unit owner: execution management for an owner who already has tradesmen, and a complete fit-out split into stages, each funded before it starts.</p>
-      </div>
-    </section>
-
-    <section class="section" data-section="method" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">The two products</p>
-          <h2 class="h2">What you actually get</h2>
-          <p class="sec-note">No prices on this page. The price follows the site visit and the bill of quantities, in writing, before any commitment.</p>
-        </div>
-
-        <div class="products">
-
-          <article class="product" data-reveal>
-            <div class="product-head">
-              <span class="num">01</span>
-              <h2>Execution management</h2>
-            </div>
-            <div>
-              <p class="who">For an owner of an apartment, villa or administrative building who already has tradesmen or contractors and needs someone to run them and check their work.</p>
-              <ul class="checks">
-                <li>Review of the bill of quantities and the drawings before any work starts.</li>
-                <li>Choosing the trades and negotiating the prices, while you agree and you pay.</li>
-                <li>A stage schedule, and daily supervision on site.</li>
-                <li>Sign-off of every item before you pay for it, with a weekly photo report.</li>
-              </ul>
-              <dl class="paydl">
-                <div><dt>How it is paid</dt><dd>A monthly fee, paid in advance at the start of each month. No percentage on materials, and the money moves between you and the tradesman directly.</dd></div>
-                <div><dt>What we need</dt><dd>The drawings if they exist, an approximate budget, and decisions made on time.</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="product" data-reveal>
-            <div class="product-head">
-              <span class="num">02</span>
-              <h2>Fit-out in stages</h2>
-            </div>
-            <div>
-              <p class="who">For an owner who wants the whole fit-out from one place, without putting large money down at the start.</p>
-              <p class="stages-k">The work is split into stages</p>
-              <ol class="stages">
-                <li><span class="n">01</span><span>Electrical and plumbing first fix</span></li>
-                <li><span class="n">02</span><span>Plastering</span></li>
-                <li><span class="n">03</span><span>Gypsum</span></li>
-                <li><span class="n">04</span><span>Tiling</span></li>
-                <li><span class="n">05</span><span>Joinery and doors</span></li>
-                <li><span class="n">06</span><span>Paint</span></li>
-                <li><span class="n">07</span><span>Handover</span></li>
-              </ol>
-              <ul class="checks">
-                <li>Each stage is funded before it starts. No stage begins before its funding is in place.</li>
-                <li>No large deposit up front, and the final payment follows item-by-item handover.</li>
-                <li>Every stage has a written bill of quantities and paperwork, handed over item by item.</li>
-              </ul>
-              <dl class="paydl">
-                <div><dt>The result</dt><dd><strong>You are not putting capital in anyone's hands</strong>, and every pound has an item and a paper behind it.</dd></div>
-              </dl>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="statement">
-      <div class="wrap">
-        <p class="label" data-reveal>Why it is paid this way</p>
-        <h2 class="stmt" data-reveal>Your money stays with you.</h2>
-        <p class="body" data-reveal>Each stage is delivered and accepted first, and the next stage is funded after that. There is no large deposit up front, and every pound sits against an item that is documented and signed off.</p>
-      </div>
-    </section>
-
-    <section class="section" data-section="services">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">Services</p>
-          <h2 class="h2">The four services</h2>
-        </div>
-        <ol class="svc-strip" data-reveal>
-          <li><span>01</span>General contracting</li>
-          <li><span>02</span>Fit-out and finishing</li>
-          <li><span>03</span>Execution management and supervision</li>
-          <li><span>04</span>Labour and materials supply</li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section" data-section="work" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="label">From the company profile</p>
-          <h2 class="h2">Cairo work</h2>
-        </div>
-        <ul class="worklist" data-reveal>
-          <li><span class="t">Three buildings in the Fifth Settlement</span><span class="m">450 m² <b>·</b> full execution</span></li>
-          <li><span class="t">Fit-out of an administrative building in Sheikh Zayed</span><span class="m">1,200 m² <b>·</b> complete fit-out</span></li>
-          <li><span class="t">Two client buildings in the Fifth Settlement</span><span class="m">supervision and execution</span></li>
-          <li><span class="t">An 11-floor building in Gesr El Suez</span><span class="m">500 m² <b>·</b> full execution</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="contact" data-section="contact">
-      <div class="wrap contact-grid">
-        <div class="contact-copy" data-reveal>
-          <p class="label">Contact</p>
-          <h2 class="h2">Start with a site visit</h2>
-          <p class="contact-line"><a class="email" href="mailto:info@viagroupinvestment.com">info@viagroupinvestment.com</a></p>
-          <p class="contact-meta"><a href="https://wa.me/201000884884">WhatsApp</a> <span class="dot">·</span> <span>Cairo, Egypt</span></p>
-        </div>
-        <img class="seal" data-reveal src="assets/seal-light.png" alt="Company seal" width="220" height="220">
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="wrap foot">
-      <span class="brand brand--foot">
-        <img src="assets/mark-paper.png" alt="" width="38" height="30">
-        <span class="brand-word">VIA</span>
-        <span class="brand-desc">Group Investment</span>
-      </span>
-      <div class="foot-meta">
-        <span>© 2026 Via Group Investment</span>
-        <span><a href="index.html?lang=en" data-cross="index.html" style="text-decoration:none;border-bottom:1px solid var(--line)">Home</a> · مجموعة ڤيا الاستثمارية · Cairo, Egypt</span>
-      </div>
-    </div>
-  </footer>
-
-</div>
-
-<script>
-/* Language switch for the execution page. Same storage key as the home page,
-   so the choice carries between the two pages. ?lang=en|ar also works, so a
-   link from the home page keeps the visitor in the language they were reading. */
-(function () {
-  var root = document.documentElement;
-  var KEY = 'via-lang';
-  var TITLES = {
-    ar: 'طريقة التنفيذ — مجموعة ڤيا الاستثمارية',
-    en: 'How we work — Via Group Investment'
-  };
-  function syncLinks(lang) {
-    document.querySelectorAll('a[data-cross]').forEach(function (a) {
-      var base = a.getAttribute('data-cross');
-      var i = base.indexOf('#');
-      var path = i < 0 ? base : base.slice(0, i);
-      var hash = i < 0 ? '' : base.slice(i);
-      a.setAttribute('href', path + '?lang=' + lang + hash);
-    });
-  }
-  function setLang(lang, store) {
-    if (lang !== 'ar') lang = 'en';
-    root.setAttribute('lang', lang);
-    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-    document.querySelectorAll('[data-page]').forEach(function (p) {
-      if (p.dataset.page === lang) { p.removeAttribute('hidden'); }
-      else { p.setAttribute('hidden', ''); }
-    });
-    document.querySelectorAll('.langswitch button').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
-    });
-    document.title = TITLES[lang];
-    syncLinks(lang);
-    if (store) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
-    window.scrollTo(0, 0);
-  }
-  document.querySelectorAll('.langswitch button').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.dataset.lang, true); });
-  });
-  var reduce = false;
-  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-  if (!reduce && 'IntersectionObserver' in window) {
-    var items = [].slice.call(document.querySelectorAll('[data-reveal]'));
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-    items.forEach(function (el) { io.observe(el); });
-  }
-  window.addEventListener('scroll', function () {
-    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
-    document.body.classList.toggle('scrolled', y > 24);
-  }, { passive: true });
-  var asked = null;
-  try { asked = new URLSearchParams(location.search).get('lang'); } catch (e) {}
-  var saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  var initial = (asked === 'ar' || asked === 'en') ? asked : (saved === 'en' ? 'en' : 'ar');
-  setLang(initial, false);
-})();
-</script>
+  </div>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
