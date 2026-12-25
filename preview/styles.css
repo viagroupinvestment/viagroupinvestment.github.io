@@ -12,11 +12,12 @@
 :root{
   --navy:#0C1A2B;
   --navy-2:#12263D;
-  --paper:#ffffff;
-  --line:#E3E8EF;
-  --line-2:#D3DBE5;
-  --ink:#0C1A2B;
-  --muted:#5B6A7E;
+  --navy-deep:#0A1524;
+  --paper:#0C1A2B;
+  --line:rgba(201,160,99,.22);
+  --line-2:rgba(201,160,99,.36);
+  --ink:#F2F5F9;
+  --muted:#A9B7C8;
   --bronze:#A87B45;
   --bronze-2:#C9A063;
   --on-navy:#F2F5F9;
@@ -470,3 +471,55 @@ html[lang="ar"] .exec-statement p.body{line-height:2}
 .sec--navy .pts .n{color:var(--bronze-2)}
 .sec--navy .sec-link{color:var(--bronze-2);border-color:var(--bronze-2)}
 .sec--navy .sec-link:hover{color:#fff}
+
+/* ================= navy & gold theme ================= */
+/* ground: two close navy depths, thin gold hairlines, gold accents only */
+body{background:var(--navy);color:var(--ink)}
+.hdr{background:rgba(12,26,43,.94);border-bottom:1px solid var(--line)}
+.nav a{color:var(--on-navy-2)}
+.nav a:hover,.nav a[aria-current="page"]{color:#fff}
+.nav a::after{background:var(--bronze-2)}
+.lang{border-color:var(--line-2)}
+.lang button{color:var(--on-navy-2)}
+.lang button[aria-pressed="true"]{background:var(--bronze-2);color:var(--navy)}
+.btn--solid,.hero .btn--solid,.cta .btn--solid,.sec--navy .btn--solid,.sec--deep .btn--solid{background:var(--bronze-2);color:var(--navy);border-color:var(--bronze-2)}
+.btn--solid:hover,.hero .btn--solid:hover,.cta .btn--solid:hover,.sec--navy .btn--solid:hover,.sec--deep .btn--solid:hover{background:#D9B47C;border-color:#D9B47C;color:var(--navy)}
+.btn--solid .arw{color:inherit}
+.btn--line{color:var(--bronze-2);border-color:var(--bronze-2)}
+.btn--line:hover{background:var(--bronze-2);color:var(--navy)}
+.btn--ghost{border-color:rgba(242,245,249,.38);color:#fff}
+.btn--ghost:hover{border-color:var(--bronze-2);color:var(--bronze-2);background:transparent}
+.skip:focus{background:var(--bronze-2);color:var(--navy);border-color:var(--bronze-2)}
+.sec{background:transparent}
+.sec--deep{background:var(--navy-deep)}
+.sec--rule{border-top:1px solid var(--line)}
+.stats{background:var(--navy-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{border-inline-start-color:var(--line)}
+.stats .stat-v{color:var(--bronze-2)}
+.card{background:var(--navy-2);border-color:var(--line)}
+.card:hover{border-color:var(--line-2);background:#152B44}
+.card .card-n,.card .n,.card [class*="num"]{color:var(--bronze-2)}
+.pcard{background:var(--navy-2);border-color:var(--line)}
+.pcard:hover{border-color:var(--line-2)}
+.pcard-fig{background:var(--navy);border-bottom:1px solid var(--line)}
+.pcard .arw{color:var(--bronze-2)}
+.ccard{border-color:var(--line);background:var(--navy-2)}
+.ccard:hover{border-color:var(--line-2);background:#152B44}
+.ccard .arw{color:var(--bronze-2)}
+.phero{border-bottom:1px solid var(--line)}
+.phero-side div{border-top-color:var(--line)}
+.cta{background:var(--navy-deep);border-top:1px solid var(--line)}
+.exec-statement{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ft{border-top:1px solid var(--line)}
+.ft-bot{border-top-color:var(--line)}
+.ft-bot .lang{border-color:var(--line-2)}
+.ft-bot .lang button[aria-pressed="true"]{background:var(--bronze-2);color:var(--navy)}
+.mnav{border-bottom:1px solid var(--line)}
+.mnav nav a{border-bottom-color:var(--line)}
+.mnav-close{border-color:var(--line-2);color:var(--bronze-2)}
+.label{color:var(--bronze-2)}
+.sec-link,.link,.more{color:var(--bronze-2)}
+.sec-link:hover,.link:hover,.more:hover{color:#fff}
+.exec-hero,.phero,.hero{background:var(--navy)}
+/* keep numerals gold where they carry a figure */
+.stat-v,.stmt,.card-n{font-variant-numeric:tabular-nums}
