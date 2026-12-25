@@ -1,4 +1,4 @@
-/* Via Group Investment — site behaviour.
+/* Via Group Investment · site behaviour.
    Language switch (English default, Arabic toggle), mobile menu, reveal on scroll.
    No dependencies, no build step. */
 (function () {
@@ -6,14 +6,14 @@
   var KEY = 'via-lang';
 
   var TITLES = {
-    index: { en: 'Via Group Investment — Contracting and development in Cairo', ar: 'مجموعة ڤيا الاستثمارية — مقاولات وتطوير عقاري في القاهرة' },
-    about: { en: 'About — Via Group Investment', ar: 'من نحن — مجموعة ڤيا الاستثمارية' },
-    services: { en: 'Our Services — Via Group Investment', ar: 'خدماتنا — مجموعة ڤيا الاستثمارية' },
-    projects: { en: 'Projects — Via Group Investment', ar: 'المشروعات — مجموعة ڤيا الاستثمارية' },
-    sectors: { en: 'Sectors — Via Group Investment', ar: 'القطاعات — مجموعة ڤيا الاستثمارية' },
-    insights: { en: 'Insights — Via Group Investment', ar: 'رؤى — مجموعة ڤيا الاستثمارية' },
-    contact: { en: 'Contact — Via Group Investment', ar: 'تواصل — مجموعة ڤيا الاستثمارية' },
-    execution: { en: 'How we work — Via Group Investment', ar: 'طريقة التنفيذ — مجموعة ڤيا الاستثمارية' }
+    index: { en: 'Via Group Investment · Contracting and development in Cairo', ar: 'مجموعة ڤيا الاستثمارية · مقاولات وتطوير عقاري في القاهرة' },
+    about: { en: 'About · Via Group Investment', ar: 'من نحن · مجموعة ڤيا الاستثمارية' },
+    services: { en: 'Our Services · Via Group Investment', ar: 'خدماتنا · مجموعة ڤيا الاستثمارية' },
+    projects: { en: 'Projects · Via Group Investment', ar: 'المشروعات · مجموعة ڤيا الاستثمارية' },
+    sectors: { en: 'Sectors · Via Group Investment', ar: 'القطاعات · مجموعة ڤيا الاستثمارية' },
+    insights: { en: 'Insights · Via Group Investment', ar: 'رؤى · مجموعة ڤيا الاستثمارية' },
+    contact: { en: 'Contact · Via Group Investment', ar: 'تواصل · مجموعة ڤيا الاستثمارية' },
+    execution: { en: 'How we work · Via Group Investment', ar: 'طريقة التنفيذ · مجموعة ڤيا الاستثمارية' }
   };
 
   var page = document.body.getAttribute('data-page') || 'index';
